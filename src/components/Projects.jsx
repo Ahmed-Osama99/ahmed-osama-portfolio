@@ -26,7 +26,7 @@ const Projects = () => {
       type: "Storefront concept",
       description:
         "A responsive storefront concept with desktop and mobile screens for browsing products, a wishlist, and a cart.",
-      stack: ["HTML", "CSS", "JavaScript"],
+      stack: ["React", "Tailwind CSS"],
       url: "https://ahmed-osama99.github.io/kaira-ecommerce/",
     },
     {
@@ -37,7 +37,7 @@ const Projects = () => {
       type: "Dashboard concept",
       description:
         "A business dashboard concept with inventory, order-list, and chart views using sample data.",
-      stack: ["HTML", "CSS", "JavaScript"],
+      stack: ["React", "Tailwind CSS", "Recharts"],
       url: "https://ahmed-osama99.github.io/DashStack/",
     },
   ];
