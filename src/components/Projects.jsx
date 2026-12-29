@@ -33,10 +33,10 @@ const Projects = () => {
       id: 3,
       img: dashstack,
       imageName: "dashstack",
-      title: "DashStack - Monitor Your Business",
+      title: "DashStack - Daily Shop Dashboard",
       type: "Dashboard concept",
       description:
-        "A business dashboard concept with inventory, order-list, and chart views using sample data.",
+        "A daily dashboard for a small online shop. It opens with what needs doing: orders to pack, orders on hold, and products running out. Built with sample data.",
       stack: ["React", "Tailwind CSS", "Recharts"],
       url: "https://ahmed-osama99.github.io/DashStack/",
     },
